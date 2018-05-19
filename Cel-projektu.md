@@ -1,0 +1,1 @@
+Projekt ma na celu uruchomienie silnika Node-RED na urządzeniu wbudowanym oraz implementację podstawowych bloków funkcjonalnych dla płytki rozszerzeń Copernicus.
