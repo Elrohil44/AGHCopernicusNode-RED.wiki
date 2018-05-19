@@ -1,19 +1,19 @@
 # Overview
-[Home](https://github.com/Elrohil44/AGHCopernicusNode-RED/wiki/Home.md)
+[Home](Home)
 
-[Cel projektu](https://github.com/Elrohil44/AGHCopernicusNode-RED/wiki/Cel-projektu.md)
+[Cel projektu](Cel-projektu)
 
-[Node-RED](https://github.com/Elrohil44/AGHCopernicusNode-RED/wiki/Node-RED.md)
+[Node-RED](Node-RED)
 
-[Instrukcja instalacji](https://github.com/Elrohil44/AGHCopernicusNode-RED/wiki/Installation-guide.md)
+[Instrukcja instalacji](Installation-guide)
 # Opis
-[Implementacja](https://github.com/Elrohil44/AGHCopernicusNode-RED/wiki/Implementacja.md)
+[Implementacja](Implementacja)
 
 ## Opis subflow
-* [CopernicusState](https://github.com/Elrohil44/AGHCopernicusNode-RED/wiki/CopernicusState.md)
+* [CopernicusState](CopernicusState)
 
 # Przyładowe użycie
-[TestFlow](https://github.com/Elrohil44/AGHCopernicusNode-RED/wiki/TestFlow.md)
+[TestFlow](TestFlow)
 
 # Źródła i import modułu
 [Import](sources-and-import)

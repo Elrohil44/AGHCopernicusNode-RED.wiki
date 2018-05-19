@@ -1,4 +1,4 @@
-Aby zacząć używać modułu, należy najpierw zainstalować NodeRED na Copernicus Board zgodnie z [instrukcją instalacji](Installation-guide.md), a następnie
+Aby zacząć używać modułu, należy najpierw zainstalować NodeRED na Copernicus Board zgodnie z [instrukcją instalacji](Installation-guide), a następnie
 wystarczy skopiować zawartość pliku [copernicusNodeRed.json](https://github.com/Elrohil44/AGHCopernicusNode-RED/blob/master/copernicusNodeRed.json) do schowka
 i w NodeRED wybrać opcję Import oraz Clipboard:
 
