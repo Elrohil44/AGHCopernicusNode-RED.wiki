@@ -1,0 +1,1 @@
+&copy; Copyright 2018 Jakub Kos, Maciej Garstka, Wiesław Stanek 
