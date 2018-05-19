@@ -16,4 +16,4 @@
 [TestFlow](https://github.com/Elrohil44/AGHCopernicusNode-RED/wiki/TestFlow.md)
 
 # Źródła i import modułu
-[Import](https://github.com/Elrohil44/AGHCopernicusNode-RED/wiki/sources-and-import.md)
+[Import](sources-and-import)
