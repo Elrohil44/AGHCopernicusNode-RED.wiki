@@ -5,7 +5,7 @@
 
 [Node-RED](Node-RED)
 
-[Instrukcja instalacji](Installation-guide)
+[Instrukcja instalacji](Instrukcja-instalacji)
 # Opis
 [Implementacja](Implementacja)
 
@@ -16,4 +16,4 @@
 [TestFlow](TestFlow)
 
 # Źródła i import modułu
-[Import](sources-and-import)
+[Import](Import-modułu)

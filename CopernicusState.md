@@ -5,7 +5,7 @@ Funkcjonalność subflow oznacza, że dany blok zbudowany jest z pewnego grafu i
 
 Zadaniem _**CopernicusState**_ jest otrzymanie wiadomości wysłanej przez płytkę z portu szeregowego. Bloki analizują więc otrzymany bajt informacji, i w zależności od jego znaczenia przetwarzają go, a następnie przekazują końcową informację na odpowiednie wyjście.
 
-Pierwsza funkcja przetwarza wiadomość z wejściowego ciągu bajtów na 1 bajt. Wynika to z tego, że węzeł odpowiedzialny za komunikację z portem szeregowym powinien być skonfigurowany aby przetwarzał otrzymane dane na wiadomości, z których każda posiada 1 bajt danych (zobacz [Instrukcję instalacji](Installation-guide)).
+Pierwsza funkcja przetwarza wiadomość z wejściowego ciągu bajtów na 1 bajt. Wynika to z tego, że węzeł odpowiedzialny za komunikację z portem szeregowym powinien być skonfigurowany aby przetwarzał otrzymane dane na wiadomości, z których każda posiada 1 bajt danych (zobacz [Instrukcję instalacji](Instrukcja-instalacji)).
 
 ![Funkcja](images/function.png)
 
