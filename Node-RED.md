@@ -1,4 +1,4 @@
-NNarzędzie programistyczne, zbudowane na Node.js. Pozwala na tworzenie oprogramowania w przeglądarce, za pomocą grafów przepływu. 
+Narzędzie programistyczne, zbudowane na Node.js. Pozwala na tworzenie oprogramowania w przeglądarce, za pomocą grafów przepływu. 
 
 Elementami grafu są bloki funkcjonalne, wykonujące zróżnicowane zadania. Każdy blok ma dobrze zdefiniowane zadanie, może otrzymać dane na wejściu, zrobić coś z nimi i przekazać dalej.
 
